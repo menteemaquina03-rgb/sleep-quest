@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>😴 Sleep Quest - Aventura no Ritmo Circadiano</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Tela Inicial -->
+        <div id="start-screen" class="screen active">
+            <div class="title-container">
+                <h1>😴 SLEEP QUEST</h1>
+                <h2>A Aventura do Ritmo Circadiano</h2>
+            </div>
+            <div class="story-box">
+                <p><strong>Dr. Rafael,</strong> você é um cronobiologista renomado. Seu paciente está com o relógio biológico desregulado! Ajude-o a restaurar o equilíbrio do sono-vigília explorando os mistérios do gene CLOCK e do sistema circadiano.</p>
+            </div>
+            <button id="start-btn" class="btn-primary">🔬 INICIAR MISSÃO</button>
+            <div class="stats-overview">
+                <div class="stat-item">
+                    <span class="stat-icon">🏆</span>
+                    <span id="total-score">0</span>
+                    <span>Pontos</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-icon">⭐</span>
+                    <span id="stars-earned">0/25</span>
+                    <span>Estrelas</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-icon">📚</span>
+                    <span id="levels-completed">0/5</span>
+                    <span>Níveis</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tela de Nível -->
+        <div id="level-screen" class="screen">
+            <div class="level-header">
+                <div class="level-info">
+                    <span class="level-badge">Nível <span id="current-level">1</span></span>
+                    <h3 id="level-title">O Relógio Biológico</h3>
+                </div>
+                <div class="health-bar">
+                    <span>⚡ Energia: </span>
+                    <div class="health-fill" id="health-fill"></div>
+                </div>
+            </div>
+            <div class="content-area">
+                <div id="lesson-content" class="lesson-content">
+                    <!-- Conteúdo educativo será inserido aqui -->
+                </div>
+                <div id="quiz-content" class="quiz-content hidden">
+                    <div class="question-box">
+                        <h4 id="question-text">O que é o ritmo circadiano?</h4>
+                        <div class="options-container" id="options-container">
+                            <!-- Opções serão inseridas aqui -->
+                        </div>
+                    </div>
+                </div>
+                <div id="minigame-content" class="minigame-content hidden">
+                    <!-- Mini-jogos serão inseridos aqui -->
+                </div>
+            </div>
+            <div class="action-buttons">
+                <button id="continue-btn" class="btn-primary hidden">➡️ Continuar</button>
+                <button id="next-level-btn" class="btn-success hidden">🌟 Próximo Nível</button>
+            </div>
+        </div>
+
+        <!-- Tela de Resultados -->
+        <div id="result-screen" class="screen">
+            <div class="result-container">
+                <h2>🎉 MISSÃO COMPLETA!</h2>
+                <div class="result-stats">
+                    <div class="result-stat">
+                        <span class="big-number" id="final-score">0</span>
+                        <span>Pontos</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="big-number" id="final-stars">0</span>
+                        <span>Estrelas</span>
+                    </div>
+                </div>
+                <div class="certificate">
+                    <h3>📜 Certificado de Cronobiologista</h3>
+                    <p>Você dominou os segredos do sono e do ritmo circadiano!</p>
+                </div>
+                <button id="restart-btn" class="btn-secondary">🔄 Jogar Novamente</button>
+                <button id="menu-btn" class="btn-primary">🏠 Menu Principal</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
